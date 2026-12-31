@@ -19,7 +19,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Setup Java
         uses: actions/setup-java@v4
@@ -45,7 +44,7 @@ jobs:
           fi
 
           test -f package.json || {
-            echo "ERROR: package.json not found"
+            echo "package.json not found"
             exit 1
           }
 
